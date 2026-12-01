@@ -1,0 +1,167 @@
+{
+  "name": "Carlos Fernando Ortega Uribe",
+  "short_name": "Carlos Ortega",
+  "headline": "Engineering student at Florida State University",
+  "intro": "I study engineering at Florida State University, focused on biomedical devices. I design in Fusion 360, publish open source, and build things people could actually use, like prosthetics and 3D-printable casts. I also TA chemistry and help run an engineering student organization.",
+  "facts": [
+    {
+      "label": "Major",
+      "value": "Mechanical Engineering (Biomedical)"
+    },
+    {
+      "label": "School",
+      "value": "Florida State University"
+    },
+    {
+      "label": "From",
+      "value": "Cali, Colombia"
+    }
+  ],
+  "accent": "#1F5FD6",
+  "github_user": "Carlos-Ortega-0",
+  "site_url": "https://Carlos-Ortega-0.github.io",
+  "sections": [
+    {
+      "id": "projects",
+      "title": "Projects",
+      "nav": "Projects",
+      "intro": "Biomedical device designs, built in Fusion 360 and published on GitHub.",
+      "projects": [
+        {
+          "title": "Universal Grip Cuff",
+          "summary": "Grip cuff with swappable adapters, in S, M and L.",
+          "detail": "An open source grip cuff with interchangeable adapters, designed for different hand sizes. CAD is finished. It has not been printed yet. Next step is printing it and getting feedback from an occupational therapist.",
+          "built": [
+            "Modeled cuff in sizes S, M and L",
+            "Designed flat and round adapters",
+            "Wrote a Fusion script",
+            "Published STEP, F3D and STL files with a full README"
+          ],
+          "tags": [
+            "Fusion 360",
+            "Open source",
+            "Assistive"
+          ],
+          "featured": true,
+          "repo": "universal-grip-cuff"
+        },
+        {
+          "title": "Kids-Sized Prosthesis",
+          "summary": "Pediatric prosthetic hand that adapts as a child grows.",
+          "detail": "A pediatric prosthetic hand built around swappable hand and socket sizes joined by one universal adapter, so a child can change size without replacing the whole device. Sizes follow average hand sizes at three major growth spurts.",
+          "built": [
+            "Designed S, M and L hand and socket sizes",
+            "Built a universal adapter",
+            "Published F3D, STEP and STL files"
+          ],
+          "tags": [
+            "Fusion 360",
+            "Pediatric",
+            "Prosthetics"
+          ],
+          "repo": "kids-sized-prosthesis"
+        },
+        {
+          "title": "Frozen Elephant Trunk Graft",
+          "summary": "Hybrid graft model for aortic arch replacement.",
+          "detail": "A Fusion model of a hybrid frozen elephant trunk graft: branched arch, collar, and a trunk with nitinol Z stents and Pt-Ir markers. CAD is finished. It has not been printed or run through CFD.",
+          "built": [
+            "Modeled branched arch, collar and stented trunk",
+            "Exported F3D, STEP and STL",
+            "Published renders and a README article"
+          ],
+          "tags": [
+            "Fusion 360",
+            "Cardiovascular"
+          ],
+          "repo": "frozen-elephant-trunk"
+        },
+        {
+          "title": "Ventilated Wrist Cast",
+          "summary": "3D-printable ventilated wrist cast in three sizes.",
+          "detail": "A 3D-printable ventilated wrist cast. Version 2 has six variants: sizes S, M and L, for right and left wrists. CAD is finished. It has not been printed yet.",
+          "built": [
+            "Built six Fusion variants (S/M/L, right and left)",
+            "Exported print-ready files"
+          ],
+          "tags": [
+            "Fusion 360",
+            "3D printing",
+            "Orthopedics"
+          ]
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "org": "Florida State University",
+      "role": "Chemistry TA",
+      "detail": [
+        "Teaching assistant in the Chem 1 lab."
+      ]
+    },
+    {
+      "org": "FUSE, FSU Panama",
+      "role": "Vice President",
+      "when": "Aug 2026 – present",
+      "detail": [
+        "Vice president of the engineering student organization at FSU Panama."
+      ]
+    },
+    {
+      "org": "Business Club, FSU Panama",
+      "role": "Board Member",
+      "when": "Jan 2026 – present",
+      "detail": [
+        "Board member of the business club at FSU Panama."
+      ]
+    },
+    {
+      "org": "Soñar Despierto",
+      "role": "Volunteer",
+      "detail": [
+        "About 30 volunteer hours in Cali."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Design",
+      "detail": "Fusion 360"
+    },
+    {
+      "name": "Programming",
+      "detail": "R (basic)"
+    },
+    {
+      "name": "Languages",
+      "detail": "Spanish, English"
+    }
+  ],
+  "emails": [
+    {
+      "label": "Email",
+      "address": "carlosfortegau@gmail.com"
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/cfou"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Carlos-Ortega-0"
+    }
+  ],
+  "footer": "Florida State University",
+  "photo": "images/portrait.jpg",
+  "photo_focus": "50% 25%",
+  "resumes": [
+    {
+      "label": "Resume",
+      "file": "cv/Carlos-Ortega-Resume.pdf"
+    }
+  ]
+}

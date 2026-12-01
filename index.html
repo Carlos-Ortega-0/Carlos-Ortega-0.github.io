@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carlos Ortega · Engineering student at Florida State University</title>
+<meta name="description" content="Engineering student at Florida State University. ">
+<meta property="og:title" content="Carlos Ortega · Engineering student at Florida State University">
+<meta property="og:description" content="I study engineering at Florida State University, focused on biomedical devices. I design in Fusion 360, publish open source, and build things people could actually use, like prosthetics and 3D-printable casts. I also TA chemistry and help run an engineering student organization.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://Carlos-Ortega-0.github.io/images/portrait.jpg"><link rel="canonical" href="https://Carlos-Ortega-0.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@500&display=swap">
+<script>(function(){var t=new URLSearchParams(location.search).get('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);})();</script>
+<style>:root{--bg:#F4EEE3;--paper:#FBF7F0;--ink:#1C1712;--muted:#6B6054;--line:#DDD2C0;--rule:#1C1712;--accent:#1F5FD6;--accent-ink:#1747A0;--on-accent:#FFFFFF;color-scheme:light;--display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110D;--paper:#1D1813;--ink:#F1E9DC;--muted:#B3A795;--line:#342A20;--rule:#F1E9DC;--accent:#4682F1;--accent-ink:#6B9BF4;--on-accent:#1C1712;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110D;--paper:#1D1813;--ink:#F1E9DC;--muted:#B3A795;--line:#342A20;--rule:#F1E9DC;--accent:#4682F1;--accent-ink:#6B9BF4;--on-accent:#1C1712;color-scheme:dark}
+
+/* Bone page, ink type, one accent. Hairline rules instead of cards.
+   Bricolage Grotesque for reading, IBM Plex Mono for numbers, dates and labels. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--display);font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.mono{font:500 .74rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:30}
+.skip:focus{left:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+
+/* the one bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1.5px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:28px;height:58px}
+.brand{font:800 1.05rem/1 var(--display);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{position:relative;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted);white-space:nowrap;padding:4px 0;transition:color .15s}
+.nav a .n{font:500 .68rem var(--mono);margin-left:4px;vertical-align:.12em}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.nav a:hover,.nav a[aria-current=true]{color:var(--ink)}
+.nav a[aria-current=true]::after{transform:scaleX(1)}
+.bar-acts{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:3px;background:none;color:var(--ink);font:600 .9rem/1.2 var(--display);text-decoration:none;cursor:pointer;transition:background .15s,color .15s;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bar .btn{padding:6px 12px;font-size:.85rem}
+
+/* opening: a short About */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:64px;align-items:center;padding:56px 0 60px;border-bottom:1.5px solid var(--rule)}
+.hero.nophoto{grid-template-columns:minmax(0,1fr)}
+.hero h1{font:800 clamp(2.5rem,5.2vw,4.1rem)/1 var(--display);letter-spacing:-.04em;margin:0 0 22px}
+.hero h1 .nick{color:var(--accent-ink)}
+.hero .intro{font-size:1.16rem;line-height:1.55;max-width:54ch;margin:0 0 26px}
+.facts{display:flex;flex-wrap:wrap;gap:14px 30px;margin:0 0 24px;padding:16px 0 0;border-top:1px solid var(--line)}
+.facts dt{margin:0}
+.facts dd{margin:2px 0 0;font-weight:700}
+.avail{margin:0 0 24px;font-size:.98rem;color:var(--muted);border-left:2px solid var(--accent);padding-left:12px;max-width:54ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.photo{margin:0}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:var(--focus,50% 30%);border-radius:3px;background:var(--line)}
+
+/* sections */
+.sec{padding:52px 0 60px;border-bottom:1px solid var(--line)}
+.sec-h{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 20px;align-items:baseline;margin-bottom:26px}
+.sec-h .mono{color:var(--accent-ink)}
+.sec-h h2{font:800 clamp(1.8rem,3vw,2.35rem)/1 var(--display);letter-spacing:-.035em;margin:0}
+.sec-h p{grid-column:2;margin:10px 0 0;color:var(--muted);max-width:58ch}
+
+/* lead (featured) entry */
+.lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px;align-items:center;width:100%;padding:0 0 30px;margin:0;border:0;border-bottom:1.5px solid var(--rule);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.lead.noimg{grid-template-columns:minmax(0,1fr)}
+.lead.noimg .s{max-width:62ch}
+.lead img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:3px}
+.lead .t{display:block;font:700 clamp(1.45rem,2.3vw,1.9rem)/1.12 var(--display);letter-spacing:-.025em;margin:10px 0 10px}
+.lead .s{display:block;color:var(--muted)}
+.go{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent-ink)}
+.lead:hover .t,.entry:hover .t{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:5px}
+
+/* numbered index */
+.index{list-style:none;margin:0;padding:0}
+.entry{display:grid;grid-template-columns:52px minmax(0,1fr) 168px;gap:20px;align-items:start;width:100%;padding:22px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.entry .num{font:500 .82rem var(--mono);color:var(--muted);padding-top:.4em;transition:color .15s}
+.entry:hover .num{color:var(--accent-ink)}
+.entry .t{display:block;font:700 1.28rem/1.22 var(--display);letter-spacing:-.018em}
+.entry .s{display:block;margin-top:4px;color:var(--muted)}
+.tags{display:block;margin-top:10px}
+.pv{display:block;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+.pv img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:3px}
+.entry:hover .pv,.entry:focus-visible .pv{opacity:1;transform:none}
+
+/* experience */
+.xp{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--rule)}
+.xp li{border-bottom:1px solid var(--line)}
+.xp summary{display:grid;grid-template-columns:170px minmax(0,1fr) 24px;gap:20px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none}
+.xp summary::-webkit-details-marker{display:none}
+.xp .what strong{font-weight:700}
+.xp .what span{color:var(--muted)}
+.plus{font:500 1.2rem/1 var(--mono);color:var(--accent-ink);transition:transform .2s;justify-self:end}
+.xp details[open] .plus{transform:rotate(45deg)}
+.xp .body{padding:0 0 20px 190px;max-width:calc(190px + 62ch)}
+.xp .body p{margin:0 0 .6em}
+.xp .body ul{margin:0;padding-left:18px}
+.xp .body li{border:0;margin:4px 0}
+.xp .body img{width:100%;max-width:62ch;border-radius:3px;margin-top:12px}
+.note{margin:18px 0 0;color:var(--muted)}
+
+/* more about me */
+.about{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:44px}
+.about.one{grid-template-columns:minmax(0,1fr)}
+.about p{margin:0 0 1em;max-width:60ch}
+.route{list-style:none;margin:6px 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:4px 0;font-weight:600}
+.route li{white-space:nowrap}
+.route li:not(:last-child)::after{content:"→";color:var(--accent-ink);padding:0 .45em}
+.skills{margin:0}
+.skills div{padding:10px 0;border-top:1px solid var(--line)}
+.skills dt{margin:0 0 2px}
+.skills dd{margin:0;font-size:.95rem}
+
+/* contact */
+.mail{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.mail:first-of-type{border-top:1.5px solid var(--rule)}
+.addr{display:block;font:800 clamp(1.2rem,3vw,1.85rem)/1.15 var(--display);letter-spacing:-.025em;word-break:break-all;user-select:all}
+.mail .acts{gap:8px}
+.copied{font:500 .74rem var(--mono);color:var(--accent-ink);text-transform:uppercase;letter-spacing:.07em;align-self:center}
+.elsewhere{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding-top:22px;border-top:1px solid var(--line)}
+.quiet{margin-left:8px;color:var(--muted);font-size:.92rem}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:22px 0 48px}
+
+/* detail panels */
+dialog{border:0;padding:0;border-radius:4px;max-width:740px;width:calc(100% - 32px);max-height:calc(100% - 32px);background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(21,17,13,.66)}
+dialog img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
+.dbody{padding:24px 28px 30px}
+.dbody h3{font:800 1.6rem/1.12 var(--display);letter-spacing:-.03em;margin:8px 0 12px}
+.dbody h4{margin:22px 0 6px}
+.dbody ul{margin:0;padding-left:20px}
+.dclose{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:1.3rem;line-height:1;cursor:pointer}
+.dactions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+
+@media (max-width:980px){
+  .bar-acts{display:none}
+  .hero{grid-template-columns:minmax(0,1fr) 280px;gap:40px}
+}
+/* phone: the bar is just the section links */
+@media (max-width:720px){
+  html{scroll-padding-top:52px}
+  .bar .wrap{height:50px;padding:0}
+  .brand{display:none}
+  .nav{margin:0;width:100%;overflow-x:auto;scrollbar-width:none;padding:0 20px;gap:20px;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a:last-child{padding-right:28px}
+  .nav a .n{display:none}
+  .hero{grid-template-columns:1fr;gap:24px;padding:24px 0 44px}
+  .photo{order:-1}
+  .photo img{aspect-ratio:4/3;object-position:var(--focus-phone,var(--focus,50% 30%))}
+  .hero h1{margin-bottom:16px}
+  .facts{gap:12px 24px}
+  .sec{padding:44px 0 48px}
+  .sec-h{grid-template-columns:1fr}
+  .sec-h p{grid-column:1}
+  .lead{grid-template-columns:1fr;gap:16px}
+  .lead .s{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .entry{grid-template-columns:34px minmax(0,1fr);gap:12px}
+  .pv{display:none}
+  .about{grid-template-columns:1fr;gap:8px}
+  .xp summary{grid-template-columns:minmax(0,1fr) 24px;gap:4px 12px}
+  .xp .when{grid-column:1/-1}
+  .xp .body{padding-left:0}
+  .mail{grid-template-columns:1fr}
+  .quiet{margin-left:0;width:100%}
+}
+</style>
+<noscript><style>dialog{display:block;position:static;margin:24px auto;box-shadow:none;border:1px solid var(--line)}.dclose{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to the content</a>
+<header class="bar"><div class="wrap">
+<a class="brand" href="#top">Carlos Ortega</a>
+<nav class="nav" aria-label="Sections"><a href="#projects">Projects<span class="n">04</span></a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="bar-acts"><a class="btn" href="cv/Carlos-Ortega-Resume.pdf?v=92684766" target="_blank" rel="noopener">Resume</a><a class="btn solid" href="mailto:carlosfortegau&#64;gmail.com">Email</a></div>
+</div></header>
+<main class="wrap" id="top">
+<div class="hero">
+<div>
+<h1>Carlos Fernando Ortega Uribe</h1>
+<p class="intro">I study engineering at Florida State University, focused on biomedical devices. I design in Fusion 360, publish open source, and build things people could actually use, like prosthetics and 3D-printable casts. I also TA chemistry and help run an engineering student organization.</p>
+<dl class="facts"><div><dt class="mono">Major</dt><dd>Mechanical Engineering (Biomedical)</dd></div><div><dt class="mono">School</dt><dd>Florida State University</dd></div><div><dt class="mono">From</dt><dd>Cali, Colombia</dd></div></dl>
+
+<div class="acts"><a class="btn solid" href="#projects">See my projects ↓</a><a class="btn" href="cv/Carlos-Ortega-Resume.pdf?v=92684766" target="_blank" rel="noopener">Resume</a><a class="btn" href="mailto:carlosfortegau&#64;gmail.com">Email me</a></div>
+</div>
+<figure class="photo" style="--focus:50% 25%;"><picture><img src="images/portrait.jpg" alt="Carlos Ortega"></picture></figure>
+</div>
+<section class="sec" id="projects" aria-labelledby="projects-h"><header class="sec-h"><span class="mono">01</span><h2 id="projects-h">Projects</h2><p>Biomedical device designs, built in Fusion 360 and published on GitHub.</p></header><button class="lead noimg" type="button" data-open="d-universal-grip-cuff" aria-haspopup="dialog"><span><span class="mono">01 · Featured</span><span class="t">Universal Grip Cuff</span><span class="s">An open source grip cuff with interchangeable adapters, designed for different hand sizes. CAD is finished. It has not been printed yet. Next step is printing it and getting feedback from an occupational therapist.</span><span class="tags mono">Fusion 360 · Open source · Assistive</span><span class="go">Read more →</span></span></button><ol class="index"><li><button class="entry" type="button" data-open="d-kids-sized-prosthesis" aria-haspopup="dialog"><span class="num">02</span><span><span class="t">Kids-Sized Prosthesis</span><span class="s">Pediatric prosthetic hand that adapts as a child grows.</span><span class="tags mono">Fusion 360 · Pediatric · Prosthetics</span></span></button></li><li><button class="entry" type="button" data-open="d-frozen-elephant-trunk" aria-haspopup="dialog"><span class="num">03</span><span><span class="t">Frozen Elephant Trunk Graft</span><span class="s">Hybrid graft model for aortic arch replacement.</span><span class="tags mono">Fusion 360 · Cardiovascular</span></span></button></li><li><button class="entry" type="button" data-open="d-ventilated-wrist-cast" aria-haspopup="dialog"><span class="num">04</span><span><span class="t">Ventilated Wrist Cast</span><span class="s">3D-printable ventilated wrist cast in three sizes.</span><span class="tags mono">Fusion 360 · 3D printing · Orthopedics</span></span></button></li></ol></section><section class="sec" id="experience" aria-labelledby="experience-h"><header class="sec-h"><span class="mono">02</span><h2 id="experience-h">Experience</h2></header><ol class="xp"><li><details><summary><span class="when mono"></span><span class="what"><strong>Chemistry TA</strong> <span>· Florida State University</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><p>Teaching assistant in the Chem 1 lab.</p></div></details></li><li><details><summary><span class="when mono">Aug 2026 – present</span><span class="what"><strong>Vice President</strong> <span>· FUSE, FSU Panama</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><p>Vice president of the engineering student organization at FSU Panama.</p></div></details></li><li><details><summary><span class="when mono">Jan 2026 – present</span><span class="what"><strong>Board Member</strong> <span>· Business Club, FSU Panama</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><p>Board member of the business club at FSU Panama.</p></div></details></li><li><details><summary><span class="when mono"></span><span class="what"><strong>Volunteer</strong> <span>· Soñar Despierto</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><p>About 30 volunteer hours in Cali.</p></div></details></li></ol><p class="note">The short version. The full story is in my <a href="cv/Carlos-Ortega-Resume.pdf?v=92684766" target="_blank" rel="noopener">resume</a>.</p></section><section class="sec" id="about" aria-labelledby="about-h"><header class="sec-h"><span class="mono">03</span><h2 id="about-h">More about me</h2></header><div class="about one"><div><p class="mono">Skills</p><dl class="skills"><div><dt class="mono">Design</dt><dd>Fusion 360</dd></div><div><dt class="mono">Programming</dt><dd>R (basic)</dd></div><div><dt class="mono">Languages</dt><dd>Spanish, English</dd></div></dl></div></div></section><section class="sec" id="contact" aria-labelledby="contact-h"><header class="sec-h"><span class="mono">04</span><h2 id="contact-h">Contact</h2><p>Email is the best way to reach me.</p></header><div class="mail"><div><span class="mono">Email</span><span class="addr">carlosfortegau&#64;gmail.com</span></div><div class="acts"><a class="btn solid" href="mailto:carlosfortegau&#64;gmail.com">Email me</a><button class="btn" type="button" data-copy="carlosfortegau@gmail.com" data-note="copy-note-0">Copy</button><span class="copied" id="copy-note-0" aria-live="polite"></span></div></div><div class="elsewhere"><a class="btn" href="cv/Carlos-Ortega-Resume.pdf?v=92684766" target="_blank" rel="noopener">Resume</a><a class="quiet" href="https://linkedin.com/in/cfou" target="_blank" rel="noopener">Also on LinkedIn</a><a class="quiet" href="https://github.com/Carlos-Ortega-0" target="_blank" rel="noopener">Also on GitHub</a></div></section>
+<footer class="mono"><span>© 2026 Carlos Ortega</span><span>Florida State University</span></footer>
+</main>
+<dialog id="d-universal-grip-cuff" aria-labelledby="d-universal-grip-cuff-t"><button class="dclose" type="button" aria-label="Close">×</button><div class="dbody"><span class="mono">Projects · 01</span><h3 id="d-universal-grip-cuff-t">Universal Grip Cuff</h3><p>An open source grip cuff with interchangeable adapters, designed for different hand sizes. CAD is finished. It has not been printed yet. Next step is printing it and getting feedback from an occupational therapist.</p><h4 class="mono">What I did</h4><ul><li>Modeled cuff in sizes S, M and L</li><li>Designed flat and round adapters</li><li>Wrote a Fusion script</li><li>Published STEP, F3D and STL files with a full README</li></ul><span class="tags mono">Fusion 360 · Open source · Assistive</span><div class="dactions"><a class="btn solid" href="https://github.com/Carlos-Ortega-0/universal-grip-cuff" target="_blank" rel="noopener">See the full project</a></div></div></dialog><dialog id="d-kids-sized-prosthesis" aria-labelledby="d-kids-sized-prosthesis-t"><button class="dclose" type="button" aria-label="Close">×</button><div class="dbody"><span class="mono">Projects · 02</span><h3 id="d-kids-sized-prosthesis-t">Kids-Sized Prosthesis</h3><p>A pediatric prosthetic hand built around swappable hand and socket sizes joined by one universal adapter, so a child can change size without replacing the whole device. Sizes follow average hand sizes at three major growth spurts.</p><h4 class="mono">What I did</h4><ul><li>Designed S, M and L hand and socket sizes</li><li>Built a universal adapter</li><li>Published F3D, STEP and STL files</li></ul><span class="tags mono">Fusion 360 · Pediatric · Prosthetics</span><div class="dactions"><a class="btn solid" href="https://github.com/Carlos-Ortega-0/kids-sized-prosthesis" target="_blank" rel="noopener">See the full project</a></div></div></dialog><dialog id="d-frozen-elephant-trunk" aria-labelledby="d-frozen-elephant-trunk-t"><button class="dclose" type="button" aria-label="Close">×</button><div class="dbody"><span class="mono">Projects · 03</span><h3 id="d-frozen-elephant-trunk-t">Frozen Elephant Trunk Graft</h3><p>A Fusion model of a hybrid frozen elephant trunk graft: branched arch, collar, and a trunk with nitinol Z stents and Pt-Ir markers. CAD is finished. It has not been printed or run through CFD.</p><h4 class="mono">What I did</h4><ul><li>Modeled branched arch, collar and stented trunk</li><li>Exported F3D, STEP and STL</li><li>Published renders and a README article</li></ul><span class="tags mono">Fusion 360 · Cardiovascular</span><div class="dactions"><a class="btn solid" href="https://github.com/Carlos-Ortega-0/frozen-elephant-trunk" target="_blank" rel="noopener">See the full project</a></div></div></dialog><dialog id="d-ventilated-wrist-cast" aria-labelledby="d-ventilated-wrist-cast-t"><button class="dclose" type="button" aria-label="Close">×</button><div class="dbody"><span class="mono">Projects · 04</span><h3 id="d-ventilated-wrist-cast-t">Ventilated Wrist Cast</h3><p>A 3D-printable ventilated wrist cast. Version 2 has six variants: sizes S, M and L, for right and left wrists. CAD is finished. It has not been printed yet.</p><h4 class="mono">What I did</h4><ul><li>Built six Fusion variants (S/M/L, right and left)</li><li>Exported print-ready files</li></ul><span class="tags mono">Fusion 360 · 3D printing · Orthopedics</span></div></dialog>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  function mark(id){links.forEach(function(a){a.setAttribute('aria-current',map[id]===a?'true':'false');});
+    var a=map[id],bar=a&&a.parentNode;if(bar&&bar.scrollWidth>bar.clientWidth)bar.scrollTo({left:a.offsetLeft-20,behavior:'smooth'});}
+  if('IntersectionObserver' in window){
+    var opts={rootMargin:'-35% 0px -60% 0px'};
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)mark(en.target.id);});},opts);
+    Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});
+    var hero=document.querySelector('.hero');
+    if(hero)new IntersectionObserver(function(es){if(es[0].isIntersecting)mark('');},opts).observe(hero);
+  }
+  window.addEventListener('scroll',function(){if(links.length&&window.innerHeight+window.scrollY>=document.body.scrollHeight-4)mark(links[links.length-1].getAttribute('href').slice(1));},{passive:true});
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var d=document.getElementById(b.dataset.open);if(d&&d.showModal)d.showModal();});});
+  document.querySelectorAll('dialog').forEach(function(d){
+    d.addEventListener('click',function(e){if(e.target===d)d.close();});
+    d.querySelector('.dclose').addEventListener('click',function(){d.close();});
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+    var t=b.dataset.copy,note=document.getElementById(b.dataset.note);
+    function done(msg){if(note)note.textContent=msg;}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done('Copied');},function(){done('Select the address to copy it');});}
+    else done('Select the address to copy it');
+  });});
+})();
+</script>
+</body>
+</html>
